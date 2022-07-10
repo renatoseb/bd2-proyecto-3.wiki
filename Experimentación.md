@@ -42,7 +42,70 @@ En la carpeta experimentos encontrará una carpeta con todos los índices llamad
 Ahora que tenemos los datos preprocesados podemos pasar experimentar y comparar con los diferentes algoritmos implementados. 
 
 ### KNN Search
+```python
+def KNN_search(Q, k, data, n = -1):
+    result = []
+    q = PriorityQueue()
+    for index, row in enumerate(data):
+        dist = ED(Q, row)
+        q.put((dist, index))
+        if n != -1 and index == n:
+            break
+     
+    result = list(q.queue)
+    result_indexes = [x[1] for x in result]
+    return result_indexes[:k]
+```
 
 ### KNN RTree
+```python
+def KNN_rtree(Q, k, data = [], n = -1, pca_ = False):
+    if n != -1:
+        index_name = f"indexes/encodings_index_{n}"
+    else:
+        index_name = f"indexes/encodings_index"
+    
+    if pca_:
+        index_name += "_pca"
+        idx = index.Index(index_name, properties=index_property_pca)
+    else:
+        idx = index.Index(index_name, properties=index_property)
+        
+    res = list(idx.nearest(coordinates=tuple(Q), num_results=k))
+    return res
+```
 
 ### KNN-HighD
+```python
+def KNN_KDTree(Q, k, data, n = -1):
+    if n != -1:
+        kd_tree = KDTree(data[:n])
+    else:
+        kd_tree = KDTree(data)
+    
+    result = kd_tree.query([Q], k)
+    return result[1][0]
+```
+
+## Resultados
+
+### KNN-Search 
+K = 8, PCA = NO, N=Todo el dataset
+<p style="display:block; margin-left:auto; margin-right:auto; width:50%" >
+    <img src="./img/all-knn-search-.png" width="500" alt> <br>
+    <em>Visualización de resultado del algoritmo KNN-Search</em> <br>
+</p>
+
+### KNN-RTree
+K = 8, PCA = NO, N=Todo el dataset
+<p style="display:block; margin-left:auto; margin-right:auto; width:50%" >
+    <img src="./img/all-knn-rtree.png" width="500" alt> <br>
+    <em>Visualización de resultado del algoritmo KNN-RTree</em> <br>
+</p>
+
+### KNN-KDTree-PCA
+K = 8, PCA = SÍ, N=Todo el dataset
+<p style="display:block; margin-left:auto; margin-right:auto; width:50%" >
+    <img src="./img/all-knn-kdtree.png" width="500" alt> <br>
+    <em>Visualización de resultado del algoritmo KNN-KDTree-PCA</em> <br>
+</p>
