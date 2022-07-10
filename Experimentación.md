@@ -146,3 +146,5 @@ Ejecutamos todos los algoritmos con diferentes tamaños de datos. Esto para pode
     <img src="./img/plots.png"  alt> <br>
     <em>Visualización de tiempos entre KNN-Secuencial, KNN-RTree, KNN-HighD</em> <br>
 </p>
+
+Para ver todo el proceso de experimentación y todos los resultados. Visitar el notebook [experimentos.ipynb](https://github.com/renatoseb/bd2-proyecto-3/blob/main/experimentos/experimentation.ipynb). 
