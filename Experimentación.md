@@ -107,5 +107,22 @@ K = 8, PCA = NO, N=Todo el dataset
 K = 8, PCA = SÍ, N=Todo el dataset
 <p style="display:block; margin-left:auto; margin-right:auto; width:50%" >
     <img src="./img/all-knn-kdtree.png" width="500" alt> <br>
+    <em>Visualización de resultado del algoritmo KNN-KDTree</em> <br>
+</p>
+
+Como podemos ver los 3 algoritmos retornan el mismo resultado pero con diferentes tiempos de consulta. 
+
+### Experimentos PCA
+<p style="display:block; margin-left:auto; margin-right:auto; width:50%" >
+    <img src="./img/all-knn-search-pca.png"  alt> <br>
+    <em>Visualización de resultado del algoritmo KNN-Search-PCA</em> <br>
+</p>
+
+<p style="display:block; margin-left:auto; margin-right:auto; width:50%" >
+    <img src="./img/all-knn-rtree-pca.png"  alt> <br>
+    <em>Visualización de resultado del algoritmo KNN-RTree-PCA</em> <br>
+</p>
+<p style="display:block; margin-left:auto; margin-right:auto; width:50%" >
+    <img src="./img/all-all-knn-kdtree-pca.png"  alt> <br>
     <em>Visualización de resultado del algoritmo KNN-KDTree-PCA</em> <br>
 </p>
