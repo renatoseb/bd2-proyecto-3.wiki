@@ -10,7 +10,7 @@ Esta librería es utilizada para facilitar la implementación de la estructura R
 Luego de crear el índice, insertamos los datos con dimensión 128. Que vendrían a ser codificaciones generadas por **Face Recognition**. 
 
 <p>
-    <img src="./rtree.png" alt>
+    <img src="./img/rtree.png" alt>
     <em>Visualización de un Rtree en 3 dimensiones</em> <br>
     Fuente: <em>https://www.researchgate.net/publication/337618916_Optimizing_and_accelerating_space-time_Ripley_%27s_K_function_based_on_Apache_Spark_for_distributed_spatiotemporal_point_pattern_analysis/figures?lo=1</em> 
 
@@ -26,7 +26,7 @@ La librería no tiene implementado `Range Search`.
 ### [PCA](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
 El método de descomposición de Sklearn nos ayuda a reducir la dimensionalidad de un vector usando _Singular Value Decomposition_ de nuestros datos para redimensionarlos en un dimensionalidad más baja. Cabe resaltar que los datos no se reescalan, _no es un estandarización_. Sino que nuestros datos se centran en la cantidad de dimensiones que le indiquemos para cada característica original de los datos de entrada. 
 <p>
-    <img src="./pca.png" alt>
+    <img src="./img/pca.png" alt>
     <em>Visualización de una reducción PCA</em> <br>
     Fuente: <em>https://www.researchgate.net/publication/329160047/figure/fig1/AS:962647923118114@1606524558642/Example-of-dimensionality-reduction-of-linear-and-nonlinear-data-by-PCA-The-same.png</em> 
 </p>
@@ -44,7 +44,7 @@ Es útil estadarizar los datos porque, en algunos casos, para muchos estimadores
 ### [KDTree](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KDTree.html)
 Es una estructura de datos que particiona sus espacios en Espacios Euclidianos para organizar puntos de $k$ dimensiones. Este árbol es un caso especial de los árboles BSP. 
 <p>
-    <img src="./kdtree.png" alt>
+    <img src="./img/kdtree.png" alt>
     <em>Visualización de una KDTree</em> <br>
     Fuente: <em>https://www.researchgate.net/figure/An-example-two-dimensional-k-d-tree-k-2-built-from-nodes-a-through-h-Dividing-planes_fig2_314298746</em> 
 </p>
