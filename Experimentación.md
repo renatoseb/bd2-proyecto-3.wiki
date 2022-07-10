@@ -87,7 +87,7 @@ def KNN_KDTree(Q, k, data, n = -1):
     return result[1][0]
 ```
 
-## Resultados
+## Experimentos
 
 ### KNN-Search 
 K = 8, PCA = NO, N=Todo el dataset
@@ -103,7 +103,7 @@ K = 8, PCA = NO, N=Todo el dataset
     <em>Visualización de resultado del algoritmo KNN-RTree</em> <br>
 </p>
 
-### KNN-KDTree-PCA
+### KNN-KDTree
 K = 8, PCA = SÍ, N=Todo el dataset
 <p style="display:block; margin-left:auto; margin-right:auto; width:50%" >
     <img src="./img/all-knn-kdtree.png"  alt> <br>
@@ -112,7 +112,7 @@ K = 8, PCA = SÍ, N=Todo el dataset
 
 Como podemos ver los 3 algoritmos retornan el mismo resultado pero con diferentes tiempos de consulta. 
 
-### Experimentos PCA
+## Experimentos PCA
 <p style="display:block; margin-left:auto; margin-right:auto; width:50%" >
     <img src="./img/all-knn-search-pca.png"  alt> <br>
     <em>Visualización de resultado del algoritmo KNN-Search-PCA</em> <br>
@@ -123,6 +123,26 @@ Como podemos ver los 3 algoritmos retornan el mismo resultado pero con diferente
     <em>Visualización de resultado del algoritmo KNN-RTree-PCA</em> <br>
 </p>
 <p style="display:block; margin-left:auto; margin-right:auto; width:50%" >
-    <img src="./img/all-all-knn-kdtree-pca.png"  alt> <br>
+    <img src="./img/all-knn-kdtree-pca.png"  alt> <br>
     <em>Visualización de resultado del algoritmo KNN-KDTree-PCA</em> <br>
+</p>
+Aquí los resultados son un poco diferentes en cada uno de los experimentos. Esto debido a que la dimensión real de los vectores característicos de las representaciones de la caras es 128. Y en estos métodos han sido reducidos a 64 dimensiones. 
+
+## Experimentos con diferentes N
+Ejecutamos todos los algoritmos con diferentes tamaños de datos. Esto para poder visualizar si es la cantidad de datos afecta en la eficiencia de los algoritmos. 
+
+| Tiempo en segundos | KNN-Secuencial | KNN-RTree | KNN-HighD |
+| ------------------ | -------------- | --------- | --------- |
+| N = 100            | 0.09           | 0.08      | 0.08      |
+| N = 200            | 0.09           | 0.16      | 0.16      |
+| N = 400            | 0.18           | 0.12      | 0.09      |
+| N = 800            | 0.17           | 0.09      | 0.1       |
+| N = 1600           | 0.14           | 0.1       | 0.14      |
+| N = 3200           | 0.19           | 0.09      | 0.13      |
+| N = 6400           | 0.29           | 0.1       | 0.18      |
+| N = 12800          | 0.6            | 0.12      | 0.33      |
+
+<p style="display:block; margin-left:auto; margin-right:auto; width:50%" >
+    <img src="./img/plots.png"  alt> <br>
+    <em>Visualización de tiempos entre KNN-Secuencial, KNN-RTree, KNN-HighD</em> <br>
 </p>
