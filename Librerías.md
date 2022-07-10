@@ -34,7 +34,7 @@ El método de descomposición de Sklearn nos ayuda a reducir la dimensionalidad 
 
 ### [Standard Scaler](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html) 
 Este método es utilizado estandarizar nuestros datos. Se estandarizan las características de esta forma
-$$z = \frac{(x-u)}{s}$$  
+![f1]
 
 $s$: Desviación estándar, $u$: Media.  
 Se elimina la media y se escala usando la varianza. \
@@ -53,3 +53,6 @@ En este caso lo utilizamos porque es una estructura de datos muy eficiente para 
 
 #### KNN Search
 Esta librería implementa la búsqueda de los vecinos más cercanos en la función [`query`](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KDTree.html#sklearn.neighbors.KDTree.query). Y realiza la búsqueda los K vecinos más cercanos en arbol que se construye, por default utiliza la métrica de distancia euclidiana. 
+
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=z=\frac{(x-u)}{s}

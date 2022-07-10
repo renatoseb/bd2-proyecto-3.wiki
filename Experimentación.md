@@ -25,7 +25,7 @@ La extracción fue realizada [aquí](https://github.com/renatoseb/bd2-proyecto-3
 \
 El archivo `.csv` resultante es [este](https://github.com/renatoseb/bd2-proyecto-3/blob/main/experimentos/encodings.csv). Contiene 129 columnas debido a las 128 dimensiones de las codificaciones de los rostros, y una columna más para guardar la etiqueta del rostro. 
 
-## Preprocesamiento PCA
+### Preprocesamiento PCA
 Ahora que tenemos los datos guardados, podemos fácilmente obtenerlos en un Dataframe y podremos trabajar con ellos de una forma rápida y eficiente para realizar la reducción de dimensiones de nuestro datos. Es importante recordar que las codificaciones tienen el tamaño de un vector de _128 dimensiones_. \
 \
 Primero, estadarizamos los datos en una dimension de entre 0 y 1. 
@@ -43,4 +43,15 @@ encodings_pca = pca.transform(encodings_normalized)
 ```
 Seteamos la dimensión reducida en 64. Porque si es que reducimos los datos una dimensión menor a 20 dimensiones, codificaciones pueden perder información relevante de los rostros. Mientras más baja sea la dimensión, mayor en las perdida de información. 
 
-## Creación de índice RTree
+### Creación de índice RTree
+Necesitamos crear los índices con los datos reducidos con PCA y los datos sin reducción. Además en la experimentación vamos a realizar pruebas con diferentes cantidades de datos. (N = 100, 200, 400, 800, 1600, 3200, 6400 y 12800).
+En la carpeta experimentos encontrará una carpeta con todos los índices llamada [indexes](https://github.com/renatoseb/bd2-proyecto-3/tree/main/experimentos/indexes). 
+
+## Algoritmos KNN
+Ahora que tenemos los datos preprocesados podemos pasar experimentar y comparar con los diferentes algoritmos implementados. 
+
+### KNN Search
+
+### KNN RTree
+
+### KNN-HighD
