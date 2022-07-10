@@ -92,21 +92,21 @@ def KNN_KDTree(Q, k, data, n = -1):
 ### KNN-Search 
 K = 8, PCA = NO, N=Todo el dataset
 <p style="display:block; margin-left:auto; margin-right:auto; width:50%" >
-    <img src="./img/all-knn-search-.png" width="500" alt> <br>
+    <img src="./img/all-knn-search-.png"  alt> <br>
     <em>Visualización de resultado del algoritmo KNN-Search</em> <br>
 </p>
 
 ### KNN-RTree
 K = 8, PCA = NO, N=Todo el dataset
 <p style="display:block; margin-left:auto; margin-right:auto; width:50%" >
-    <img src="./img/all-knn-rtree.png" width="500" alt> <br>
+    <img src="./img/all-knn-rtree.png"  alt> <br>
     <em>Visualización de resultado del algoritmo KNN-RTree</em> <br>
 </p>
 
 ### KNN-KDTree-PCA
 K = 8, PCA = SÍ, N=Todo el dataset
 <p style="display:block; margin-left:auto; margin-right:auto; width:50%" >
-    <img src="./img/all-knn-kdtree.png" width="500" alt> <br>
+    <img src="./img/all-knn-kdtree.png"  alt> <br>
     <em>Visualización de resultado del algoritmo KNN-KDTree</em> <br>
 </p>
 
