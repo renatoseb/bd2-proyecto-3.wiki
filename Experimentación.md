@@ -1,12 +1,3 @@
-<style>
-    .center {
-        display: block;
-        margin-left: auto;
-        margin-right: auto;
-        width: 50%;
-    }
-</style>
-
 ## Dataset
 Utilizamos un dataset con imágenes de rostros etiquetados. Este dataset contiene 13000 imágenes de rostros de personajes conocidos. Fue utilizado en la conferencia ICCV 2019. [Enlace](http://vis-www.cs.umass.edu/lfw/)
 <p style="display:block; margin-left:auto; margin-right:auto; width:50%" >

@@ -34,8 +34,10 @@ El método de descomposición de Sklearn nos ayuda a reducir la dimensionalidad 
 
 ### [Standard Scaler](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html) 
 Este método es utilizado estandarizar nuestros datos. Se estandarizan las características de esta forma
-<img src=" http://chart.apis.google.com/chart?cht=tx&chl=z=\frac{(x-u)}{s}" alt>
 
+<p style="display:block; margin-left:auto; margin-right:auto; width:50%" >
+<img src=" http://chart.apis.google.com/chart?cht=tx&chl=z=\frac{(x-u)}{s}" alt>
+<p>
 s: Desviación estándar, u: Media.  
 Se elimina la media y se escala usando la varianza. \
 La estadarización siempre buscará que los datos este en el orden de entre 0 y 1. Pero con las misma dimensiones que las originales.
