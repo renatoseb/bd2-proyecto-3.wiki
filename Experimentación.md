@@ -1,0 +1,46 @@
+<style>
+    .center {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        width: 50%;
+    }
+</style>
+
+## Dataset
+Utilizamos un dataset con imágenes de rostros etiquetados. Este dataset contiene 13000 imágenes de rostros de personajes conocidos. Fue utilizado en la conferencia ICCV 2019. [Enlace](http://vis-www.cs.umass.edu/lfw/)
+<p class="center">
+    <img src="./img/dataset.png" width="500" alt> <br>
+    <em>Dataset Labeled Faces in the Wild Home, utilizado en ICCV 2019</em> <br>
+    Fuente: <em>http://vis-www.cs.umass.edu/lfw/</em> 
+</p>
+
+## Preprocesamiento de datos
+En primer lugar, primero debemos reconocer la estructura de nuestro dataset. Todos los datos se encuentran en etiquetados por nombre de carpeta y nombre de imagen. Los nombres de las carpetas tienen los nombres de las personas que se encuentran ahí. Cada carpeta contiene una o más imágenes de la misma persona. De acuerdo, entonces ya tenemos identificado cuales serán nuestras etiquetas.  \
+\
+Luego, debemos realizar la codificación de los rostros en cada imagen dentro del dataset, y guardar esta codificación con la etiqueta respectiva. \
+\
+Por lo tanto, guardamos los datos en un archivo `.csv` por la rapidez a la que podemos acceder a ellos con la librería Pandas. \
+La extracción fue realizada [aquí](https://github.com/renatoseb/bd2-proyecto-3/blob/main/experimentos/extract_encodings.ipynb). Se utilizó el servicio Kaggle, debido al uso de gpu para acelerar la extracción de los datos. \
+\
+El archivo `.csv` resultante es [este](https://github.com/renatoseb/bd2-proyecto-3/blob/main/experimentos/encodings.csv). Contiene 129 columnas debido a las 128 dimensiones de las codificaciones de los rostros, y una columna más para guardar la etiqueta del rostro. 
+
+## Preprocesamiento PCA
+Ahora que tenemos los datos guardados, podemos fácilmente obtenerlos en un Dataframe y podremos trabajar con ellos de una forma rápida y eficiente para realizar la reducción de dimensiones de nuestro datos. Es importante recordar que las codificaciones tienen el tamaño de un vector de _128 dimensiones_. \
+\
+Primero, estadarizamos los datos en una dimension de entre 0 y 1. 
+```python
+scaler = StandardScaler()
+scaler.fit(encodings_values)
+encodings_normalized = scaler.transform(encodings_values)
+```
+Luego, con los datos ya estadarizados, reducimos la dimensión de los vectores
+```python
+pca_dims = 64
+pca = PCA(n_components=pca_dims)
+pca.fit(encodings_normalized)
+encodings_pca = pca.transform(encodings_normalized)
+```
+Seteamos la dimensión reducida en 64. Porque si es que reducimos los datos una dimensión menor a 20 dimensiones, codificaciones pueden perder información relevante de los rostros. Mientras más baja sea la dimensión, mayor en las perdida de información. 
+
+## Creación de índice RTree
