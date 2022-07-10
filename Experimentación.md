@@ -9,7 +9,7 @@
 
 ## Dataset
 Utilizamos un dataset con imágenes de rostros etiquetados. Este dataset contiene 13000 imágenes de rostros de personajes conocidos. Fue utilizado en la conferencia ICCV 2019. [Enlace](http://vis-www.cs.umass.edu/lfw/)
-<p class="center">
+<p style="display:block; margin-left:auto; margin-right:auto; width:50%" >
     <img src="./img/dataset.png" width="500" alt> <br>
     <em>Dataset Labeled Faces in the Wild Home, utilizado en ICCV 2019</em> <br>
     Fuente: <em>http://vis-www.cs.umass.edu/lfw/</em> 
