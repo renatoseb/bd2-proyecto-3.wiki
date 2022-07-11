@@ -1,6 +1,6 @@
 # Introducción
 En este proyecto utilizaremos una librería de reconocimiento facial para extraer vectores característicos de imágenes. A partir de esta data, construiremos un índice y evaluaremos la similitud utilizando técnicas de búsqueda de nearest-neighbor (KNN).
-## objetivo
+## Objetivo
 Crear una aplicación que permita al usuario realizar consultas basadas en imágenes a través de una interfaz intuitiva y simple.
 ## Descripción de los datos
 Usamos una colección de 13000 foto-retratos de personas famosas. En base a esto se crea el índice para poder realizar las consultas con las fotos subidas por el usuario.
